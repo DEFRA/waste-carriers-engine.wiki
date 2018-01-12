@@ -2,7 +2,9 @@
 
 ## Overview
 The waste carrier renewal service is for Waste carriers, brokers and dealers who have been classified as upper tier, upper tier licences are valid for three years. Renewal of this licence costs £105.
+
 Waster carriers, brokers and dealers who are classified as lower tier have a licence that does not expire, so no renewal is required.
+
 Classification between upper and lower tier is determined by answering a series of questions during registration, these questions are asked again during renewal to check that the correct licence is held on renewal.
 
 ### Business logic
