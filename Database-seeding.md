@@ -8,6 +8,8 @@ You can add your own custom seeds by adding a JSON file to the `db/seeds` folder
 
 ## reg_identifiers
 
-If no reg_identifier is provided, the app will generate one on seeding. This are incremental, so CBDU1 will be followed by CBDU2 or CBDL2, and so on. The counter for reg_identifier numbers is stored in the registrations database.
+If no `reg_identifier` is provided, the app will generate one on seeding. This are incremental, so CBDU1 will be followed by CBDU2 or CBDL2, and so on.
 
-You can also provide a specific reg_identifier with your seeds – for example, if you need to use a specific URL for an acceptance test.
+The counter for `reg_identifier` numbers is stored in the registrations database.
+
+You can also provide a specific `reg_identifier` with your seeds – for example, if you need to use a specific URL for an acceptance test.
