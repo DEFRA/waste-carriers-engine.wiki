@@ -13,3 +13,5 @@ If no `reg_identifier` is provided, the app will generate one on seeding. This a
 The counter for `reg_identifier` numbers is stored in the registrations database.
 
 You can also provide a specific `reg_identifier` with your seeds – for example, if you need to use a specific URL for an acceptance test. `reg_identifier`s have to be unique.
+
+Seeds with defined `reg_identifier`s are loaded first to avoid clashing with the automatically-generated `reg_identifier`s other seeds may have.
