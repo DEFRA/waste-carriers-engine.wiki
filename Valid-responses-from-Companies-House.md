@@ -1,8 +1,8 @@
 ## Overview
 
-The existing service connects with [Companies house](http://wck2.companieshouse.gov.uk//wcframe?name=accessCompanyInfo) to confirm that a registrant's company or limited liability partnership registration number is valid, and to check the status of the organisation.
+The existing service connects with [Companies House](http://wck2.companieshouse.gov.uk//wcframe?name=accessCompanyInfo) to confirm that a registrant's company or limited liability partnership registration number is valid, and to check the status of the organisation.
 
-Companies house actually returns a multitude of statuses so this page is about recording the business decision as to what responses are valid.
+Companies House actually returns a multitude of statuses so this page is about recording the business decision as to what responses are valid.
 
 It is based on a detailed response provided by our product owner on 14 December 2017.
 
@@ -56,7 +56,7 @@ The sub-set of statuses give more detail about a top level status (and we've rec
 
 ## Valid responses
 
-Currently the only valid responses i.e. those that will allow a user to progress with their registration are **active** and**voluntary-arrangement**.
+Currently the only valid responses i.e. those that will allow a user to progress with their registration are **active** and **voluntary-arrangement**.
 
 The service defaults to accepting only these values, but it can be overridden by setting the environment variable 
 `WCRS_FRONTEND_ALLOWED_COMPANY_STATUSES`. This is loaded at runtime into the Rails configuration.
