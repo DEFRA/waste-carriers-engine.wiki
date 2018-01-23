@@ -51,3 +51,7 @@ We rely on a [background job](https://github.com/DEFRA/waste-carriers-service/wi
 | 22 Jan 2018 00:05 | Expired background job is run     | status = EXPIRED                          | EXPIRED        | EXPIRED      | LISTED     |
 | 22 Jan 2018 01:00 | EPR export run                    |                                           | EXPIRED        | EXPIRED      | LISTED     |
 | 22 Jan 2018 06:05 | EPR import run                    |                                           | EXPIRED        | EXPIRED      | NOT LISTED |
+
+## As is and to be
+
+The explanation set out here is not the 'as-is' situation but the 'to-be' once our work on renewals is complete (currently planned for Apr/May 2018).
