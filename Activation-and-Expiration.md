@@ -28,11 +28,11 @@ Users do not have to verify their email address for a registration to become act
 
 ## Expiration
 
-## Lower tier
+### Lower tier
 
 Lower tier registrations never expire. Once activated they remain so until they are revoked either by the user or the Environment Agency.
 
-## Upper tier
+### Upper tier
 
 An upper tier registration expires 3 years from the date of activation. So a registration that is marked **ACTIVE** on 22 Jan 2015 at 14:35 is officially
 
