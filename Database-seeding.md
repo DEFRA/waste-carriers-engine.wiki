@@ -15,3 +15,9 @@ The counter for `reg_identifier` numbers is stored in the registrations database
 You can also provide a specific `reg_identifier` with your seeds – for example, if you need to use a specific URL for an acceptance test. `reg_identifier`s have to be unique.
 
 Seeds with defined `reg_identifier`s are loaded first to avoid clashing with the automatically-generated `reg_identifier`s other seeds may have.
+
+## Heroku
+
+To reset the database in Heroku because of restrictions at the firewall in the environments we work in, using the CLI to run commands generally times out.
+
+So instead log into your Heroku dashboard and select the **waste-carriers-renewals** app. In the top right corner click the **More** button and then select **Run console**. You'll then be presented with a window into which you can add the `rake db:reset` command and run it.
