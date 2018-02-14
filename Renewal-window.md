@@ -12,7 +12,7 @@ The current window is **3 months** prior to the registration expiring. So given 
 - Registration officially active from 00:00 Mar 25 2015
 - Registration expires 24:00 24 Mar 2018
 
-The period in which the registration would be eligible for renewal is 00:00 Dec 24 2018 to 24:00 Mar 24 2018. As you can see 'month' is not a standard unit e.g. 30 days. It is explicitly 3 months prior to the date of expiry. This means in terms of time some users would have a slightly longer period to renew than others, depending on which months fall in the renewal window.
+The period in which the registration would be eligible for renewal is 00:00 Dec 25 2018 to 24:00 Mar 24 2018. As you can see 'month' is not a standard unit e.g. 30 days. It is explicitly 3 months prior to the date of expiry. This means in terms of time some users would have a slightly longer period to renew than others, depending on which months fall in the renewal window.
 
 ### The regulations
 
