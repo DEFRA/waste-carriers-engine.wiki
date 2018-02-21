@@ -1,13 +1,13 @@
 All registrations require details about certain key people for the business or organisation. Who those people are depends on the type of business – for example, partnerships have partners, while a sole trader registration just has a single business owner.
 
-# Number of key people
+## Number of key people
 
 The number of key people for a registration depends on the business type.
 
 - Partnerships must have at least 2 key people
 - Sole traders should only have 1 key person
 
-# Age restrictions
+## Age restrictions
 
 There are minimum age restrictions for key people:
 
