@@ -6,6 +6,7 @@ The number of key people for a registration depends on the business type.
 
 - Partnerships must have at least 2 key people
 - Sole traders should only have 1 key person
+- There is no maximum number of key people for any business type, except sole traders
 
 ## Age restrictions
 
