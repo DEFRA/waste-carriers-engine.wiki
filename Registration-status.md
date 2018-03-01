@@ -29,7 +29,7 @@ Upper tier registrations [expire after 3 years](https://github.com/DEFRA/waste-c
 
 ### INACTIVE
 
-A registration is marked as `INACTIVE` when the **De-register** option is used by the user (when signed in) or by NCCC in the back office. Both upper and lower tier registrations can be de-registered and once done, cannot be marked as anything else.
+A registration is marked as `INACTIVE` when the **Delete** option is used by the user (when signed in) or the **De-register** option by NCCC in the back office. Both upper and lower tier registrations can be de-registered and once done, cannot be marked as anything else.
 
 ### PENDING
 
