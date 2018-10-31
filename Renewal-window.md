@@ -21,9 +21,3 @@ Previously the service used a 6 month renewal window based on what the legacy sy
 From March 2017 we as a regulator are required to comply with **Growth Duty** (section 108 of the Deregulation Act 2015). Essentially it requires us to have regard to the desirability of promoting economic growth (view the [statutory guidance](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/603743/growth-duty-statutory-guidance.pdf)).
 
 Based on this we as a service were advised to allow at least 2 to 3 months for people to renew. To view the full version of the guidance please see the related [Jira task](https://eaflood.atlassian.net/browse/WC-196).
-
-## Grace period
-
-We define grace period as the period of time after a registration has expired during which a user can still renew their registration. There is currently is no grace period on the waste carriers service.
-
-Once a registration has expired there is no facility to renew it. The only option available to users is to create a new registration.
