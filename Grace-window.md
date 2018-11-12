@@ -8,14 +8,14 @@ N.B. This feature is due to ship in the very near future, but at this time is no
 
 ## Current window [pending]
 
-The current window is *3 days* after the registration has expired (see [Activation and Expiration](https://github.com/DEFRA/waste-carriers-renewals/wiki/Activation-and-Expiration) for specifics on when a registration expires).
+The current window is *5 days* after the registration has expired (see [Activation and Expiration](https://github.com/DEFRA/waste-carriers-renewals/wiki/Activation-and-Expiration) for specifics on when a registration expires).
 
 For example if the a registration expires on 1 Oct 2018, then the registration
 
 - was ACTIVE on Sept 30, and EXPIRED on Oct 1
-- can still be renewed from Oct 1 to Oct 3 at the latest
+- can still be renewed from Oct 1 to Oct 5 at the latest
 
-There could be some confusion because 1 + 3 = 4, but it's important to remember that a registration is expired on its expiry date. Hence the 3 day grace window includes Oct 1.
+There could be some confusion because 1 + 5 = 6, but it's important to remember that a registration is expired on its expiry date. Hence the 5 day grace window includes Oct 1.
 
 ## Configuration
 
